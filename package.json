@@ -22,7 +22,7 @@
     "fs-extra": "~1.0.0",
     "md5": "^2.2.1",
     "moment": "^2.29.4",
-    "morgan": ">=1.9.1",
+    "morgan": ">=1.10.1",
     "nconf": "0.11.4",
     "nodemailer": "^6.9.9",
     "nodemailer-smtp-transport": "^0.1.13",
