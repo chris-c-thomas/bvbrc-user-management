@@ -7,7 +7,7 @@
     "build-image": "./buildImage.sh"
   },
   "dependencies": {
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "body-parser": "^1.20.3",
     "bson": "^0.2.17",
     "cli-progress": "^3.11.0",
